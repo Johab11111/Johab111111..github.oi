@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>CodeMind AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="index.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">
+    <div class="logo-icon">⚡</div>
+    CodeMind
+  </div>
+  <ul class="nav-links">
+    <li><a href="#editor">Editor</a></li>
+    <li><a href="#lenguajes">Lenguajes</a></li>
+    <li><a href="#funciones">Funciones</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="btn-sm btn-outline">Iniciar sesión</button>
+    <button class="btn-sm btn-filled" onclick="document.getElementById('registro').scrollIntoView({behavior:'smooth'})">Registrarse</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+
+  <div class="hero-pill">
+    <span class="pill-dot"></span>
+    v2.0 · Nuevo modelo disponible
+  </div>
+
+  <h1>
+    El copiloto IA<br>
+    para <span class="grad-text">programadores</span>
+  </h1>
+
+  <p class="hero-desc">
+    Genera, depura y optimiza código en cualquier lenguaje con inteligencia artificial.
+    Más rápido, más limpio, sin errores.
+  </p>
+
+  <div class="hero-cta">
+    <button class="btn-hero btn-hero-primary" onclick="document.getElementById('registro').scrollIntoView({behavior:'smooth'})">
+      Empezar gratis →
+    </button>
+    <button class="btn-hero btn-hero-secondary" onclick="document.getElementById('editor').scrollIntoView({behavior:'smooth'})">
+      Ver demo
+    </button>
+  </div>
+
+  <div class="stats">
+    <div class="stat-item">
+      <div class="stat-num">15<span>+</span></div>
+      <div class="stat-label">Lenguajes</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">99<span>%</span></div>
+      <div class="stat-label">Precisión</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">2<span>s</span></div>
+      <div class="stat-label">Respuesta</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">50<span>k+</span></div>
+      <div class="stat-label">Devs activos</div>
+    </div>
+  </div>
+</section>
+
+<!-- EDITOR -->
+<section class="editor-section reveal" id="editor">
+  <div style="text-align:center;margin-bottom:.5rem">
+    <span class="section-tag">// demo en vivo</span>
+  </div>
+  <h2 class="section-title" style="text-align:center">Código generado al instante</h2>
+
+  <div class="editor-layout">
+    <div class="editor-card">
+      <div class="editor-topbar">
+        <div class="editor-dots">
+          <div class="ed ed1"></div><div class="ed ed2"></div><div class="ed ed3"></div>
+        </div>
+        <span class="editor-lang">Python 3.12</span>
+      </div>
+      <div class="editor-body">
+        <div><span class="cm"># Prompt: "API REST con JWT"</span></div>
+        <div>&nbsp;</div>
+        <div><span class="kw">from</span> <span class="var">fastapi</span> <span class="kw">import</span> <span class="fn">FastAPI</span>, <span class="fn">Depends</span></div>
+        <div><span class="kw">from</span> <span class="var">jose</span> <span class="kw">import</span> <span class="fn">jwt</span></div>
+        <div>&nbsp;</div>
+        <div><span class="var">app</span> <span class="op">=</span> <span class="fn">FastAPI</span><span class="var">()</span></div>
+        <div><span class="var">SECRET</span> <span class="op">=</span> <span class="str">"codemind_secret"</span></div>
+        <div>&nbsp;</div>
+        <div><span class="op">@</span><span class="var">app</span>.<span class="fn">post</span><span class="var">(</span><span class="str">"/token"</span><span class="var">)</span></div>
+        <div><span class="kw">async def</span> <span class="fn">login</span><span class="var">(user: </span><span class="fn">str</span><span class="var">):</span></div>
+        <div>&nbsp;&nbsp;<span class="var">token</span> <span class="op">=</span> <span class="fn">jwt</span>.<span class="fn">encode</span><span class="var">(</span></div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="var">{</span><span class="str">"sub"</span><span class="op">:</span> <span class="var">user</span><span class="var">}, </span><span class="var">SECRET</span></div>
+        <div>&nbsp;&nbsp;<span class="var">)</span></div>
+        <div>&nbsp;&nbsp;<span class="kw">return</span> <span class="var">{</span><span class="str">"token"</span><span class="op">:</span> <span class="var">token</span><span class="var">}</span></div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:1rem">
+      <div class="output-card">
+        <div class="output-header">
+          <div class="output-dot"></div>
+          ANÁLISIS COMPLETADO
+        </div>
+        <div class="output-item">
+          <span class="output-icon">🔐</span>
+          <div class="output-text">
+            <strong>Autenticación JWT</strong>
+            Token generado con clave secreta. Se recomienda usar variables de entorno.
+          </div>
+        </div>
+        <div class="output-item">
+          <span class="output-icon">⚡</span>
+          <div class="output-text">
+            <strong>Rendimiento óptimo</strong>
+            Función asíncrona detectada. Manejo correcto de async/await.
+          </div>
+        </div>
+        <div class="output-item">
+          <span class="output-icon">✅</span>
+          <div class="output-text">
+            <strong>Sin errores detectados</strong>
+            Código válido y listo para producción.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LENGUAJES -->
+<section class="langs-section reveal" id="lenguajes">
+  <span class="section-tag">// compatibilidad</span>
+  <h2 class="section-title">Soportamos tu stack</h2>
+  <div class="lang-scroll">
+    <div class="lang-chip"><span class="e">🐍</span>Python</div>
+    <div class="lang-chip"><span class="e">⚡</span>C++</div>
+    <div class="lang-chip"><span class="e">☕</span>Java</div>
+    <div class="lang-chip"><span class="e">🌐</span>JavaScript</div>
+    <div class="lang-chip"><span class="e">🔷</span>TypeScript</div>
+    <div class="lang-chip"><span class="e">🏗️</span>HTML/CSS</div>
+    <div class="lang-chip"><span class="e">🦀</span>Rust</div>
+    <div class="lang-chip"><span class="e">🐹</span>Go</div>
+    <div class="lang-chip"><span class="e">🍎</span>Swift</div>
+    <div class="lang-chip"><span class="e">🤖</span>Kotlin</div>
+    <div class="lang-chip"><span class="e">🧊</span>C#</div>
+    <div class="lang-chip"><span class="e">🐘</span>PHP</div>
+    <div class="lang-chip"><span class="e">💎</span>Ruby</div>
+    <div class="lang-chip"><span class="e">📊</span>R</div>
+    <div class="lang-chip"><span class="e">⚙️</span>+más</div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features-section reveal" id="funciones">
+  <div style="text-align:center">
+    <span class="section-tag">// capacidades</span>
+    <h2 class="section-title">Todo en uno</h2>
+  </div>
+  <div class="feat-grid">
+    <div class="feat-card">
+      <div class="feat-num">01 — GENERACIÓN</div>
+      <h3>Código desde texto</h3>
+      <p>Describe en español lo que necesitas y obtén código limpio, comentado y listo para usar.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-num">02 — DEPURACIÓN</div>
+      <h3>Fix automático de bugs</h3>
+      <p>Pega tu código roto. La IA detecta el error, explica la causa y lo corrige al instante.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-num">03 — OPTIMIZACIÓN</div>
+      <h3>Código más rápido</h3>
+      <p>Analiza complejidad algorítmica y sugiere mejoras de rendimiento y uso de memoria.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-num">04 — CONVERSIÓN</div>
+      <h3>Traducción de lenguajes</h3>
+      <p>Convierte Python a TypeScript, C++ a Java, o cualquier combinación en segundos.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-num">05 — TESTING</div>
+      <h3>Tests automáticos</h3>
+      <p>Genera pruebas unitarias con casos normales, límite y excepciones cubiertos.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-num">06 — DOCS</div>
+      <h3>Documentación IA</h3>
+      <p>Añade comentarios, docstrings y README a cualquier proyecto automáticamente.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTER -->
+<section class="register-section reveal" id="registro">
+  <div class="register-card">
+    <h2>Empieza hoy</h2>
+    <p>Crea tu cuenta gratuita y programa con IA</p>
+    <div class="field">
+      <label>Usuario</label>
+      <input id="reg-user" type="text" placeholder="tu_usuario"
+        onfocus="this.style.borderColor='var(--accent)'"
+        onblur="this.style.borderColor='var(--border)'"/>
+    </div>
+    <div class="field">
+      <label>Contraseña</label>
+      <input id="reg-pass" type="password" placeholder="••••••••"
+        onfocus="this.style.borderColor='var(--accent)'"
+        onblur="this.style.borderColor='var(--border)'"/>
+    </div>
+    <button class="btn-register" onclick="registrar()">Crear cuenta →</button>
+    <p id="reg-msg"></p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="logo" style="font-size:.95rem">
+    <div class="logo-icon" style="width:24px;height:24px;font-size:.7rem">⚡</div>
+    CodeMind AI
+  </div>
+  <span>© 2026 CodeMind AI · Todos los derechos reservados</span>
+  <span class="footer-heart">Hecho con ❤️ para devs</span>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
